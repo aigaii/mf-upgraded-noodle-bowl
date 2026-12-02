@@ -14,8 +14,8 @@ RECIPE_TEXT = (
     "2 tbsp hot water in bowl. 4) Boil 420 ml water (high); cook noodles "
     "2m15s, adding bok choy last 45s. 5) Ladle broth into bowl, whisk, add "
     "noodles, lime, pork, egg, toppings.\n"
-    "Variations: Sub 120 g torn oyster mushrooms + 1 tsp soy (vegan); swap "
-    "pork for 100 g seared shrimp + 1 tsp butter.\n"
+    "Variations: Sub 120 g oyster mushrooms + 1 tsp soy (vegan); swap "
+    "pork for 100 g shrimp + 1 tsp butter.\n"
     "Tips: 1) Undercook noodles 45s so they stay springy. 2) Whisk miso "
     "off-heat. 3) Add peanuts last."
 )
